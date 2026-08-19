@@ -1,0 +1,108 @@
+[
+  {
+    "id": "berbera",
+    "name": "Berbera",
+    "location": "Woqooyi Galbeed Coast",
+    "category": "Coast",
+    "motif": "boat",
+    "description": "A historic Red Sea port where turquoise water meets golden shoreline, once a trading harbor on the ancient incense route.",
+    "story": "For centuries Berbera welcomed dhows from across the Gulf of Aden. Today its long white beaches and warm, shallow water make it Somaliland's most beloved coastal escape, especially at sunset when the old port glows gold.",
+    "image": "assets/images/destinations/berbera.webp",
+    "alt": "Sunset over Berbera's coastline with a traditional wooden boat anchored near shore"
+  },
+  {
+    "id": "laas-geel",
+    "name": "Laas Geel",
+    "location": "Near Hargeisa",
+    "category": "Heritage",
+    "motif": "rockart",
+    "description": "One of Africa's best-preserved rock art sites, with vivid paintings of cattle and herders dating back thousands of years.",
+    "story": "Discovered in 2002, the granite shelters of Laas Geel hold some of the continent's oldest and most vibrant rock art. The ochre and white figures still carry the colour and detail of a pastoral world painted millennia ago.",
+    "image": "assets/images/destinations/laas-geel.webp",
+    "alt": "Ancient painted rock art of cattle and herders at Laas Geel, Somaliland"
+  },
+  {
+    "id": "daallo",
+    "name": "Daallo Mountains",
+    "location": "Sanaag Region",
+    "category": "Mountains",
+    "motif": "mountains",
+    "description": "Misty highland forests and dramatic escarpments rising above the coastal plain, home to rare cloud forest and cool mountain air.",
+    "story": "Where the plateau falls away toward the Gulf of Aden, the Daallo range holds juniper forest, thick fog and views that stretch for miles. It is one of the few places in the Horn of Africa where the air turns cool and green.",
+    "image": "assets/images/destinations/daallo-mountains.webp",
+    "alt": "Dramatic highland escarpment and forested cliffs of the Daallo mountain range"
+  },
+  {
+    "id": "zeila",
+    "name": "Zeila",
+    "location": "Awdal Region",
+    "category": "Heritage",
+    "motif": "coral",
+    "description": "A weathered coral-stone port town whose crumbling walls trace centuries of trade between Africa and the Arabian Peninsula.",
+    "story": "Once a powerful sultanate and gateway to the interior, Zeila's coral-brick ruins still stand along its quiet shoreline. Its shallow lagoons and scattered islets make it one of Somaliland's most atmospheric heritage destinations.",
+    "image": "assets/images/destinations/zeila.webp",
+    "alt": "Weathered coral-stone arches of the historic ruins of Zeila at dusk"
+  },
+  {
+    "id": "sheikh",
+    "name": "Sheikh",
+    "location": "Sahil Region",
+    "category": "Mountains",
+    "motif": "mountains",
+    "description": "A cool highland town on the road to the coast, known for pine-covered slopes and colonial-era architecture.",
+    "story": "Sheikh sits at the point where the northern escarpment drops toward the sea, giving it a mild climate rare in the region. Its winding mountain road offers some of the most striking viewpoints in Somaliland.",
+    "image": "assets/images/destinations/sheikh.webp",
+    "alt": "The winding mountain road through the Sheikh pass, Somaliland"
+  },
+  {
+    "id": "maydh",
+    "name": "Maydh",
+    "location": "Sanaag Coast",
+    "category": "Coast",
+    "motif": "boat",
+    "description": "A remote fishing village with a striking blue-domed shrine set against the open waters of the Gulf of Aden.",
+    "story": "Far along the northern coast, Maydh remains a working fishing community wrapped in quiet coastal beauty, its landmark shrine visible for miles across the water."
+  },
+  {
+    "id": "hargeisa",
+    "name": "Hargeisa",
+    "location": "Capital City",
+    "category": "Cities",
+    "motif": "city",
+    "description": "The capital and cultural heart of Somaliland, alive with markets, poetry, and a growing skyline.",
+    "story": "Rebuilt from the ground up, Hargeisa today is a city of energy and resilience. Its markets, cafes and public art reflect a culture that prizes hospitality, oral poetry and community.",
+    "image": "assets/images/destinations/hargeisa.webp",
+    "alt": "Aerial view of Hargeisa with its mountain backdrop at golden hour"
+  },
+  {
+    "id": "borama",
+    "name": "Borama",
+    "location": "Awdal Region",
+    "category": "Cities",
+    "motif": "city",
+    "description": "A green, tree-lined university town in the western highlands, known for its calm pace and fertile surroundings.",
+    "story": "Set among the greenest hills in the country, Borama is known for education, agriculture and a gentler rhythm of daily life than the capital."
+  },
+  {
+    "id": "lughaya",
+    "name": "Lughaya",
+    "location": "Awdal Coast",
+    "category": "Coast",
+    "motif": "boat",
+    "description": "A quiet coastal town along the Gulf of Aden, with wide beaches largely untouched by development.",
+    "story": "Lughaya's coastline stretches wide and empty, its fishing boats pulled onto pale sand, offering a rare, unhurried stretch of Somaliland's shore.",
+    "image": "assets/images/destinations/lughaya.webp",
+    "alt": "A wide, undeveloped sandy beach along the coast near Lughaya"
+  },
+  {
+    "id": "las-qorey",
+    "name": "Las Qorey",
+    "location": "Sanaag Coast",
+    "category": "Coast",
+    "motif": "coral",
+    "description": "A small eastern coastal town where the mountains meet the sea, framed by dramatic cliffs and clear water.",
+    "story": "Backed by rugged coastal mountains, Las Qorey offers some of the most dramatic land-meets-sea scenery in eastern Somaliland.",
+    "image": "assets/images/destinations/las-qorey.webp",
+    "alt": "Coastal mountains meeting the sea near Las Qorey, Somaliland"
+  }
+]

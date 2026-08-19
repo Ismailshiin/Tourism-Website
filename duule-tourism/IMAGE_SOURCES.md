@@ -1,0 +1,41 @@
+# IMAGE_SOURCES.md — DUULE TOURISM
+
+This file documents every photograph used on the site: where it came from, how it's used, and — most importantly — what is and isn't known about its licensing. Anthropic/Claude has no way to independently verify the copyright status, original creator, or license of images supplied by a user in conversation; the notes below reflect that honestly rather than inventing sourcing detail. **Please read the "Action needed" column before this site goes live or is used commercially.**
+
+| # | File(s) | Used on | Source | Creator | License | Usage notes | Action needed |
+|---|---|---|---|---|---|---|---|
+| 1 | `hero/berbera-sunset.jpg` / `.webp` | Home hero, Berbera destination card, Beach & Ocean experience card, Gallery ("Berbera Sunset") | Supplied directly by the project owner at project start | Unknown | Unknown — not stated by supplier | No visible watermark, no identifiable people | Confirm you hold rights to this photo (own photography, purchased license, or CC-licensed with attribution available) before public launch |
+| 2 | `destinations/laas-geel.webp`, `gallery/laas-geel-rock-art.webp` | Laas Geel destination card, "Why Somaliland" home section, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Close-up of a rock art panel; no identifiable people | Confirm source/license before public launch |
+| 3 | `destinations/daallo-mountains.webp`, `experiences/nature-mountains.webp`, `gallery/daallo-mountains.webp` | Daallo Mountains destination card, Nature & Mountains experience card, "Visual Story" home section, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Landscape only, no identifiable people. Composition style (crop ratio, color grading) is consistent with a professionally shot or stock photograph | Confirm source/license before public launch |
+| 4 | `destinations/zeila.webp`, `experiences/history-heritage.webp`, `gallery/zeila-coast.webp` | Zeila destination card, History & Heritage experience card, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Cropped from the original to remove litter visible in the foreground of the source photo; no identifiable people | Confirm source/license before public launch |
+| 5 | `experiences/adventure.webp`, `gallery/somaliland-culture.webp` ("Exploring Laas Geel") | Adventure experience card, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | **Contains identifiable, recognizable people (a tour group).** Appears to be a candid/personal photo rather than stock photography | **Do not use commercially without confirming you have consent or a model release from the people shown.** This is a genuine legal exposure (right of publicity / privacy), not just a licensing formality. Recommend either securing consent, cropping to exclude faces, or replacing this image before launch |
+| 6 | `experiences/culture.webp`, `gallery/traditional-life.webp`, `about/people-and-culture.webp` | Culture experience card, Gallery, About page | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | **Contains an identifiable person.** Composition, lighting and color grading strongly resemble professional editorial/documentary photography, which is typically copyrighted to the photographer and not free to use commercially | **Do not use commercially without confirming licensing and the subject's consent.** If this is a licensed editorial photo, it likely requires a paid commercial-use license (editorial licenses often exclude advertising/commercial use entirely) |
+| 7 | `destinations/hargeisa.webp`, `gallery/hargeisa-streets.webp` | Hargeisa destination card, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Aerial cityscape, no visible watermark, no identifiable individuals | Confirm source/license before public launch |
+| 8 | `destinations/sheikh.webp`, `gallery/sheikh-highlands.webp` | Sheikh destination card, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Mountain valley and road, no visible watermark, no identifiable individuals | Confirm source/license before public launch |
+| 9 | `destinations/lughaya.webp` | Lughaya destination card | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Wide open beach; distant figures not individually identifiable. **Location not confirmed** — assigned to Lughaya based on visual fit with the description ("wide beaches largely untouched by development"), not a verified geotag | Confirm both licensing and that this photo is actually Lughaya before public launch |
+| 10 | `destinations/las-qorey.webp`, `gallery/las-qorey-cliffs.webp` | Las Qorey destination card, Gallery | Supplied directly by the project owner (this session) | Unknown | Unknown — not stated by supplier | Coastal town with mountains near shore; distant figures not individually identifiable. **Location not confirmed** — assigned to Las Qorey based on visual fit ("where mountains meet the sea"), not a verified geotag | Confirm both licensing and that this photo is actually Las Qorey before public launch |
+
+## Images excluded — do not use
+
+Two additional photos were supplied in the same batch as #7–10 but were **not used anywhere on the site**:
+
+- An aerial Hargeisa cityscape carrying a visible **"Photo by Yusuf Dahir"** credit watermark.
+- An aerial market/street scene carrying a visible **"SADAM GURAY"** credit watermark.
+
+Both carry an explicit, visible photographer credit — a clear signal of claimed authorship. Per the project brief's own rule ("avoid watermarked images") and basic copyright caution, neither was integrated into the site in any form. If you have permission from these photographers to use their work, let me know and I can integrate a cropped (watermark-free) version with proper photo credit — cropping out a watermark without permission does not resolve the underlying rights question, only permission does.
+
+A third file — a 10-panel collage mockup showing a sample photo for every destination card — was used only as a **style/layout reference** to understand which destination each new upload was intended for. No image was extracted or cropped from that collage; its own sub-images have entirely unknown provenance and are not part of this site.
+
+## Images NOT included (no source available)
+
+The build brief asked for photography covering Maydh and Borama as well. No usable photos were supplied for these two — every candidate photo either had a visible watermark (see "Images excluded" above) or clearly depicted somewhere else. Per the brief's own instruction ("if an image cannot legally be used, do not include it"), no images were sourced from a general web search to fill these gaps. Maydh and Borama currently keep the site's original gold contour illustration ("motif") system, which required no external licensing.
+
+## Bottom line
+
+**Every photo on this site right now is "source unknown."** Nothing was invented — the table above states plainly what isn't known rather than guessing at a plausible-sounding photographer or license. Three images (#5, #6, and the culture photo) carry an additional identifiable-person risk on top of the licensing question, and two more (#9, #10) have unconfirmed location claims. Before this site is used publicly or commercially:
+
+1. Confirm you have the rights to use all ten photos (you took them, licensed them, or they're confirmed CC0/public domain).
+2. For the images with visible people, confirm consent from those shown, or replace/crop them.
+3. Confirm the Lughaya and Las Qorey photos actually depict those towns, or update the caption/location to whatever is accurate.
+4. Update this file with the real source, creator, and license once known — replace "Unknown" with the actual facts, don't leave placeholder text.
+5. Only 2 of 10 destinations (Maydh, Borama) and 1 of 6 experience categories (Photography) still lack real photography — send photos for these if you'd like full photo coverage.

@@ -1,0 +1,285 @@
+/* ==================================================
+   DUULE TOURISM — COMPONENTS
+   ================================================== */
+
+/* ---------- Motif art (signature illustration system) ----------
+   Every destination/experience/gallery visual is a single-line
+   gold contour illustration on a navy gradient field, in place of
+   stock photography. Categories map to a shared set of motifs:
+   boat (coast), mountains (highlands), rockart (Laas Geel heritage),
+   coral (coastal ruins/reef), city (towns).
+------------------------------------------------------------------ */
+
+.motif {
+  position: relative;
+  width: 100%; height: 100%;
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 140% at 15% 10%, rgba(200,162,76,0.16), transparent 55%),
+    linear-gradient(160deg, var(--color-navy-soft) 0%, var(--color-navy) 55%, var(--color-deep-navy) 100%);
+}
+.motif::before {
+  content: '';
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(248,246,241,0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(248,246,241,0.05) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: radial-gradient(80% 80% at 50% 40%, black, transparent 90%);
+}
+.motif svg {
+  position: relative;
+  width: 58%; height: 58%;
+  stroke: var(--color-gold-light);
+  fill: none;
+  stroke-width: 1.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 6px 18px rgba(200,162,76,0.18));
+  transition: transform var(--dur-med) var(--ease);
+}
+
+/* Real photography variant — used wherever a card/media slot has an
+   actual image (item.image in the data) instead of a motif illustration.
+   Applied directly to an <img class="dest-card-media"> element, which
+   already inherits position:absolute; inset:0 from .dest-card-media. */
+img.dest-card-media {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform var(--dur-med) var(--ease);
+}
+
+/* ---------- Destination / experience cards ---------- */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  gap: 1.6rem;
+}
+
+.dest-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 3/4;
+  background: var(--color-navy-2);
+  border: 1px solid rgba(248,246,241,0.06);
+  transition: transform var(--dur-med) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.dest-card:hover { transform: translateY(-6px); border-color: rgba(200,162,76,0.35); }
+.dest-card:hover .motif svg { transform: scale(1.08) translateY(-4px); }
+.dest-card:hover img.dest-card-media { transform: scale(1.06); }
+
+.dest-card-media { position: absolute; inset: 0; }
+.dest-card-overlay {
+  position: absolute; inset: 0;
+  background: var(--overlay-card);
+  z-index: 1;
+}
+.dest-card-body {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+  padding: 1.5rem;
+}
+.dest-card-category {
+  display: inline-block;
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--color-gold-light);
+  margin-bottom: 0.5rem;
+}
+.dest-card-body h3 { margin-bottom: 0.3rem; }
+.dest-card-location {
+  display: flex; align-items: center; gap: 0.4rem;
+  font-size: 0.78rem; color: rgba(248,246,241,0.7);
+  margin-bottom: 0.7rem;
+}
+.dest-card-location svg { width: 13px; height: 13px; }
+.dest-card-desc {
+  font-size: 0.85rem;
+  color: rgba(248,246,241,0.75);
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: max-height var(--dur-med) var(--ease), opacity var(--dur-med) var(--ease), margin var(--dur-med) var(--ease);
+}
+.dest-card:hover .dest-card-desc,
+.dest-card:focus-within .dest-card-desc { max-height: 90px; opacity: 1; margin-bottom: 0.9rem; }
+
+.dest-card-link {
+  display: inline-flex; align-items: center; gap: 0.5rem;
+  font-size: 0.76rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--color-white);
+}
+.dest-card-link svg { width: 14px; height: 14px; transition: transform var(--dur-fast) var(--ease); }
+.dest-card:hover .dest-card-link svg { transform: translateX(4px); }
+
+/* Experience category cards (larger, home preview + experiences page) */
+.exp-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 4/3;
+  border: 1px solid rgba(248,246,241,0.06);
+  transition: transform var(--dur-med) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+.exp-card:hover { transform: translateY(-6px); border-color: rgba(200,162,76,0.35); }
+.exp-card:hover .motif svg { transform: scale(1.08); }
+.exp-card:hover img.dest-card-media { transform: scale(1.06); }
+.exp-card-body { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; padding: 1.5rem; }
+.exp-card-body h3 { margin-bottom: 0.4rem; }
+.exp-card-body p { font-size: 0.86rem; color: rgba(248,246,241,0.78); margin-bottom: 0.8rem; }
+.exp-card-arrow {
+  width: 38px; height: 38px; border-radius: 50%;
+  border: 1px solid rgba(248,246,241,0.3);
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color var(--dur-fast), background var(--dur-fast), transform var(--dur-fast);
+}
+.exp-card-arrow svg { width: 15px; height: 15px; }
+.exp-card:hover .exp-card-arrow { border-color: var(--color-gold-light); background: rgba(200,162,76,0.15); transform: translateX(3px); }
+
+/* ---------- Filters ---------- */
+.filter-bar {
+  display: flex;
+  gap: 0.7rem;
+  flex-wrap: wrap;
+  margin-bottom: var(--space-lg);
+}
+.filter-btn {
+  padding: 0.65rem 1.3rem;
+  border-radius: 999px;
+  border: 1px solid rgba(248,246,241,0.22);
+  background: transparent;
+  color: rgba(248,246,241,0.75);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all var(--dur-fast) var(--ease);
+}
+.filter-btn:hover { border-color: var(--color-gold-light); color: var(--color-white); }
+.filter-btn.active {
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  color: var(--color-ink);
+}
+
+/* card fade for filtering */
+.card-grid .dest-card,
+.card-grid .gallery-item {
+  transition: transform var(--dur-med) var(--ease), border-color var(--dur-fast) var(--ease), opacity var(--dur-med) var(--ease);
+}
+.card-hidden { display: none !important; }
+.card-enter { animation: cardIn var(--dur-med) var(--ease) both; }
+@keyframes cardIn { from { opacity: 0; transform: translateY(14px) scale(0.98); } to { opacity: 1; transform: translateY(0) scale(1); } }
+
+/* ---------- Gallery (masonry-style grid) ---------- */
+.gallery-grid {
+  columns: 4 260px;
+  column-gap: 1.2rem;
+}
+.gallery-item {
+  break-inside: avoid;
+  margin-bottom: 1.2rem;
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid rgba(248,246,241,0.06);
+  cursor: pointer;
+  background: var(--color-navy-2);
+}
+.gallery-item .motif { aspect-ratio: 1/1; }
+.gallery-item:nth-child(3n+1) .motif { aspect-ratio: 3/4; }
+.gallery-item:nth-child(5n+2) .motif { aspect-ratio: 4/3; }
+.gallery-item img { width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4/3; }
+.gallery-caption {
+  position: absolute; left: 0; right: 0; bottom: 0; z-index: 2;
+  padding: 1.1rem 1.2rem;
+  background: var(--overlay-card);
+  opacity: 0; transform: translateY(6px);
+  transition: opacity var(--dur-fast) var(--ease), transform var(--dur-fast) var(--ease);
+}
+.gallery-item:hover .gallery-caption,
+.gallery-item:focus-visible .gallery-caption { opacity: 1; transform: translateY(0); }
+.gallery-caption .cat { font-size: 0.65rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-gold-light); display: block; margin-bottom: 0.2rem; }
+.gallery-caption .title { font-family: var(--font-display); font-size: 1.05rem; }
+.gallery-item:hover .motif svg { transform: scale(1.1); }
+.gallery-zoom-icon {
+  position: absolute; top: 1rem; right: 1rem; z-index: 2;
+  width: 34px; height: 34px; border-radius: 50%;
+  background: rgba(6,18,31,0.55);
+  backdrop-filter: blur(6px);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; transition: opacity var(--dur-fast) var(--ease);
+}
+.gallery-item:hover .gallery-zoom-icon { opacity: 1; }
+.gallery-zoom-icon svg { width: 15px; height: 15px; }
+
+/* ---------- Lightbox ---------- */
+.lightbox {
+  position: fixed; inset: 0; z-index: 200;
+  background: rgba(6,10,16,0.94);
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; visibility: hidden;
+  transition: opacity var(--dur-med) var(--ease), visibility var(--dur-med);
+}
+.lightbox.open { opacity: 1; visibility: visible; }
+.lightbox-inner {
+  position: relative;
+  width: min(920px, 90vw);
+  max-height: 84vh;
+  transform: scale(0.96);
+  transition: transform var(--dur-med) var(--ease);
+}
+.lightbox.open .lightbox-inner { transform: scale(1); }
+.lightbox-media {
+  width: 100%;
+  aspect-ratio: 4/3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+.lightbox-media img { width: 100%; height: 100%; object-fit: cover; }
+.lightbox-info { display: flex; align-items: center; justify-content: space-between; margin-top: 1.2rem; }
+.lightbox-info .cat { font-size: 0.7rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-gold-light); display: block; margin-bottom: 0.3rem; }
+.lightbox-close, .lightbox-prev, .lightbox-next {
+  position: absolute;
+  width: 46px; height: 46px; border-radius: 50%;
+  border: 1px solid rgba(248,246,241,0.25);
+  background: rgba(6,18,31,0.5);
+  color: var(--color-white);
+  display: flex; align-items: center; justify-content: center;
+  transition: border-color var(--dur-fast), background var(--dur-fast);
+}
+.lightbox-close:hover, .lightbox-prev:hover, .lightbox-next:hover { border-color: var(--color-gold-light); background: rgba(200,162,76,0.18); }
+.lightbox-close { top: -60px; right: 0; }
+.lightbox-prev { top: 50%; left: -60px; transform: translateY(-50%); }
+.lightbox-next { top: 50%; right: -60px; transform: translateY(-50%); }
+.lightbox-close svg, .lightbox-prev svg, .lightbox-next svg { width: 18px; height: 18px; }
+
+/* ---------- Floating destination card (hero) ---------- */
+.hero-floating-card {
+  position: absolute;
+  right: 6%;
+  top: 22%;
+  z-index: 2;
+  width: 230px;
+  padding: 1.2rem;
+  border-radius: var(--radius-md);
+  background: rgba(10,29,48,0.55);
+  border: 1px solid rgba(200,162,76,0.3);
+  backdrop-filter: blur(14px);
+}
+.hero-floating-card .fc-label { font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-gold-light); margin-bottom: 0.4rem; display: block; }
+.hero-floating-card h4 { font-size: 1.15rem; margin-bottom: 0.3rem; }
+.hero-floating-card p { font-size: 0.78rem; color: rgba(248,246,241,0.7); }
+
+/* ---------- About page pillars grid variant ---------- */
+.about-block { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); margin-top: var(--space-md); }
+.about-block .item { padding: 1.8rem; border: 1px solid rgba(248,246,241,0.08); border-radius: var(--radius-md); background: var(--color-navy-2); }
+.about-block .item h3 { margin-bottom: 0.7rem; }
+.about-block .item p { color: var(--color-gray); font-size: 0.95rem; }
+
+.stat-row { display: flex; gap: var(--space-lg); flex-wrap: wrap; margin-top: var(--space-md); }
+.stat { }
+.stat .num { font-family: var(--font-display); font-size: 2.4rem; color: var(--color-gold-light); }
+.stat .lbl { font-size: 0.8rem; color: var(--color-gray); letter-spacing: 0.04em; }

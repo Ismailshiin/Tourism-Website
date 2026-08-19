@@ -1,0 +1,92 @@
+[
+  {
+    "id": "g1",
+    "title": "Berbera Sunset",
+    "category": "Coast",
+    "motif": "boat",
+    "image": "assets/images/hero/berbera-sunset.webp",
+    "alt": "Sunset over the coast of Berbera, Somaliland, with a traditional boat anchored near shore"
+  },
+  {
+    "id": "g2",
+    "title": "Berbera Coastline",
+    "category": "Coast",
+    "motif": "coral"
+  },
+  {
+    "id": "g3",
+    "title": "Laas Geel Rock Art",
+    "category": "Heritage",
+    "motif": "rockart",
+    "image": "assets/images/gallery/laas-geel-rock-art.webp",
+    "alt": "Ancient painted rock art of cattle and herders at Laas Geel, Somaliland"
+  },
+  {
+    "id": "g4",
+    "title": "Daallo Escarpment",
+    "category": "Mountains",
+    "motif": "mountains",
+    "image": "assets/images/gallery/daallo-mountains.webp",
+    "alt": "Dramatic forested escarpment in the Daallo mountain range, Somaliland"
+  },
+  {
+    "id": "g5",
+    "title": "Zeila Ruins",
+    "category": "Heritage",
+    "motif": "coral",
+    "image": "assets/images/gallery/zeila-coast.webp",
+    "alt": "Coral-stone arches of the historic ruins of Zeila at dusk"
+  },
+  {
+    "id": "g6",
+    "title": "Sheikh Highlands",
+    "category": "Mountains",
+    "motif": "mountains",
+    "image": "assets/images/gallery/sheikh-highlands.webp",
+    "alt": "The winding mountain road through the Sheikh pass, Somaliland"
+  },
+  {
+    "id": "g7",
+    "title": "Hargeisa Streets",
+    "category": "Culture",
+    "motif": "city",
+    "image": "assets/images/gallery/hargeisa-streets.webp",
+    "alt": "Aerial view of Hargeisa with its mountain backdrop at golden hour"
+  },
+  {
+    "id": "g8",
+    "title": "Traditional Dhow",
+    "category": "Coast",
+    "motif": "boat"
+  },
+  {
+    "id": "g9",
+    "title": "Nomadic Life",
+    "category": "Nature",
+    "motif": "mountains",
+    "image": "assets/images/gallery/traditional-life.webp",
+    "alt": "A woman in traditional dress walking a camel across the Somaliland countryside"
+  },
+  {
+    "id": "g10",
+    "title": "Exploring Laas Geel",
+    "category": "Heritage",
+    "motif": "coral",
+    "image": "assets/images/gallery/somaliland-culture.webp",
+    "alt": "Travelers standing beneath a rock shelter overlook near the Laas Geel site, Somaliland"
+  },
+  {
+    "id": "g11",
+    "title": "Market Life",
+    "category": "Culture",
+    "motif": "city"
+  },
+  {
+    "id": "g12",
+    "title": "Las Qorey Cliffs",
+    "category": "Coast",
+    "motif": "mountains",
+    "image": "assets/images/gallery/las-qorey-cliffs.webp",
+    "alt": "Coastal mountains meeting the sea near Las Qorey, Somaliland"
+  }
+]

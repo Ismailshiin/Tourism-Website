@@ -1,0 +1,54 @@
+[
+  {
+    "id": "beach-ocean",
+    "name": "Beach & Ocean",
+    "motif": "boat",
+    "short": "Relax beside clear waters and endless horizons.",
+    "long": "From the calm shallows of Berbera to the wide, empty sands of Lughaya, Somaliland's coastline offers warm water, quiet beaches and dramatic sunsets over the Gulf of Aden.",
+    "image": "assets/images/experiences/beach-ocean.webp",
+    "alt": "Sunset over the Berbera coastline, Somaliland"
+  },
+  {
+    "id": "nature-mountains",
+    "name": "Nature & Mountains",
+    "motif": "mountains",
+    "short": "Explore dramatic landscapes and highland scenery.",
+    "long": "Climb from the coastal plain into the cool highlands of Daallo and Sheikh, where juniper forest, mist and sweeping escarpment views feel worlds away from the desert below.",
+    "image": "assets/images/experiences/nature-mountains.webp",
+    "alt": "Forested escarpment in the Somaliland highlands"
+  },
+  {
+    "id": "history-heritage",
+    "name": "History & Heritage",
+    "motif": "rockart",
+    "short": "Step into ancient stories preserved across generations.",
+    "long": "Somaliland's past is written into its landscape, from the painted rock shelters of Laas Geel to the coral-stone ruins of Zeila, once a powerful trading sultanate.",
+    "image": "assets/images/experiences/history-heritage.webp",
+    "alt": "Historic coral-stone ruins of Zeila, Somaliland"
+  },
+  {
+    "id": "culture",
+    "name": "Culture",
+    "motif": "city",
+    "short": "Experience traditions, hospitality and everyday life.",
+    "long": "Poetry, tea houses, bustling markets and generous hospitality define daily life across Somaliland's towns and cities, offering a warm introduction to local culture.",
+    "image": "assets/images/experiences/culture.webp",
+    "alt": "A woman in traditional dress walking a camel across the Somaliland countryside"
+  },
+  {
+    "id": "adventure",
+    "name": "Adventure",
+    "motif": "mountains",
+    "short": "For travelers seeking unforgettable landscapes.",
+    "long": "Mountain roads, coastal cliffs and remote villages reward travelers willing to venture beyond the capital, with scenery that shifts dramatically from desert to highland to sea.",
+    "image": "assets/images/experiences/adventure.webp",
+    "alt": "Travelers exploring a rock shelter overlook near Laas Geel, Somaliland"
+  },
+  {
+    "id": "photography",
+    "name": "Photography",
+    "motif": "coral",
+    "short": "Capture places, people and moments worth remembering.",
+    "long": "Golden coastal light, ancient rock art and dramatic mountain vistas make Somaliland a rewarding destination for photographers seeking scenes rarely captured elsewhere."
+  }
+]
